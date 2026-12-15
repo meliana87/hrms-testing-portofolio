@@ -1,2 +1,2 @@
-# hrms-manual-testing-portfolio
-Manual QA Testing Portfolio – HR Management System
+# hrms-testing-portfolio
+Manual and Automation QA Testing Portfolio – HR Management System
